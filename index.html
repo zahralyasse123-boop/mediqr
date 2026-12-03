@@ -70,11 +70,13 @@
       color: var(--navy);
     }
 
-    .logo span {
-      color: var(--teal);
-    }
+    .logo span  
 
-    nav {
+    nav {.logo img {
+  display: block;
+  height: 56px;
+  width: auto;
+}
       display: flex;
       gap: 20px;
       flex-wrap: wrap;
@@ -433,7 +435,9 @@
 
   <header>
     <div class="container navbar">
-      <a class="logo" href="#accueil">Medi<span>QR</span></a>
+     <a class="logo" href="#accueil">
+  <img src="logo.png.png" alt="Logo MediQR">
+</a> 
 
       <nav aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
